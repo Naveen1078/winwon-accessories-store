@@ -254,14 +254,10 @@ const PRODUCTS = [
     ]
   }
 ];
+
 let activeCategory = "All";
 let searchQuery = "";
-let cart = [];
-try {
-  cart = JSON.parse(localStorage.getItem("winwon_cart_v1") || "[]");
-} catch (err) {
-  cart = [];
-}
+let cart = JSON.parse(localStorage.getItem("winwon_cart_v1") || "[]");
 
 const productsGrid = document.getElementById("productsGrid");
 const categoryPills = document.getElementById("categoryPills");
@@ -289,10 +285,7 @@ function getDiscountPercent(price, mrp) {
 
 function renderVisual(product) {
   if (product.image) {
-    const src =
-      (window.WINWON_EMBEDDED_IMAGES && window.WINWON_EMBEDDED_IMAGES[product.image]) ||
-      product.image;
-    return `<img src="${src}" alt="${product.name}" loading="lazy" />`;
+    return `<img src="${product.image}" alt="${product.name}" loading="lazy" />`;
   }
   return product.svg || SVGS.smartGadget;
 }
@@ -394,11 +387,7 @@ function renderProducts() {
 }
 
 function saveCart() {
-  try {
-    localStorage.setItem("winwon_cart_v1", JSON.stringify(cart));
-  } catch (err) {
-    // Ignore storage errors on restricted file:// contexts
-  }
+  localStorage.setItem("winwon_cart_v1", JSON.stringify(cart));
 }
 
 function addToCart(productId) {
@@ -440,6 +429,7 @@ function renderCart() {
     cartTotalEl.textContent = "₹0";
     return;
   }
+
   let subtotal = 0;
   cartItemsEl.innerHTML = cart
     .map((entry) => {

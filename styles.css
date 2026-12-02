@@ -499,6 +499,7 @@ button, input, select, textarea {
   box-shadow: var(--shadow-md);
   border-color: #cbd5e1;
 }
+
 .product-thumb {
   position: relative;
   background: linear-gradient(145deg, #f8fafc 0%, #eef2f7 100%);
@@ -1060,4 +1061,4 @@ button, input, select, textarea {
   .showcase-grid {
     grid-template-columns: 1fr;
   }
-  }
+}
