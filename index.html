@@ -1,1 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Winwon Accessories Store | Mobile Accessories, Gadgets, Wallets &amp; Jewellery</title>
+  <meta name="description" content="Winwon Accessories Store — Shop Mobile Accessories, Bluetooth Speakers, Bluetooth &amp; Wired Earphones, Data Cables, Smart Gadgets, Solar Lamps, Mobile Stands, 3D Mobile Magnifiers, Gents Wallets &amp; Belts, Artificial Jewellery &amp; more. Call or WhatsApp: +91 7982239378." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <div>
+        <span class="announcement-highlight">Winwon Accessories Store</span> — Retail &amp; Wholesale Best Deals | Fast WhatsApp Order
+      </div>
+      <div class="announcement-links">
+        <a href="tel:+917982239378" aria-label="Call 7982239378">📞 +91 7982239378</a>
+        <a href="https://wa.me/917982239378?text=Hello%20Winwon%20Accessories%20Store!%20I%20want%20to%20know%20more%20about%20your%20products." target="_blank" rel="noopener">💬 WhatsApp Now</a>
+      </div>
+    </div>
+  </div>
 
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-main">
+      <a href="#top" class="brand">
+        <div class="brand-mark">W</div>
+        <div class="brand-text">
+          <strong>Winwon</strong>
+          <span>Accessories Store</span>
+        </div>
+      </a>
+
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search speaker, earphone, solar lamp, wallet, jewellery..."
+          aria-label="Search products"
+        />
+      </div>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/917982239378?text=Hello%20Winwon%20Accessories%20Store!%20Please%20share%20today's%20catalog."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-whatsapp"
+        >
+          WhatsApp
+        </a>
+        <button class="btn btn-primary cart-btn" id="openCartBtn" type="button" aria-label="Open Cart">
+          🛒 Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">⚡ All-in-One Tech, Lifestyle &amp; Fashion Store</div>
+        <h1>
+          Welcome to <span>Winwon</span> Accessories Store
+        </h1>
+        <p>
+          Your trusted shop for quality Mobile Accessories, Bluetooth Speakers &amp; Earphones, Wired Earphones, Fast Data Cables, Smart Gadgets, Solar Lamps, Mobile Stands, 3D Mobile Magnifiers, Gents Wallets &amp; Belts, Artificial Jewellery &amp; more.
+        </p>
+
+        <div class="hero-tags">
+          <span class="hero-tag">🔊 Bluetooth Speakers</span>
+          <span class="hero-tag">🎧 Earphones &amp; Cables</span>
+          <span class="hero-tag">☀️ Solar Lamps</span>
+          <span class="hero-tag">📽️ 3D Magnifiers</span>
+          <span class="hero-tag">👛 Wallets &amp; Belts</span>
+          <span class="hero-tag">✨ Artificial Jewellery</span>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#catalog" class="btn btn-accent">Explore Products ↓</a>
+          <a
+            href="https://wa.me/917982239378?text=Hello%20Winwon%20Accessories%20Store!%20I%20would%20like%20to%20place%20an%20order."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-whatsapp"
+          >
+            💬 Order on WhatsApp
+          </a>
+          <a href="tel:+917982239378" class="btn btn-outline" style="background: rgba(255,255,255,0.08); color: #fff; border-color: rgba(255,255,255,0.2);">
+            📞 Call 7982239378
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="showcase-grid">
+          <div class="showcase-tile" data-jump-category="Audio &amp; Speakers">
+            <div class="showcase-icon">🔊</div>
+            <div>
+              <strong>Audio &amp; Earphones</strong>
+              <span>BT Speakers, TWS, Wired</span>
+            </div>
+          </div>
+          <div class="showcase-tile" data-jump-category="Cables &amp; Stands">
+            <div class="showcase-icon">🔌</div>
+            <div>
+              <strong>Cables &amp; Stands</strong>
+              <span>Fast Cables, Mobile Stands</span>
+            </div>
+          </div>
+          <div class="showcase-tile" data-jump-category="Smart Gadgets &amp; Solar">
+            <div class="showcase-icon">☀️</div>
+            <div>
+              <strong>Smart &amp; Solar</strong>
+              <span>Solar Lamps, Smart Gadgets</span>
+            </div>
+          </div>
+          <div class="showcase-tile" data-jump-category="3D Magnifier">
+            <div class="showcase-icon">📱</div>
+            <div>
+              <strong>3D Magnifier</strong>
+              <span>HD Screen Enlarger</span>
+            </div>
+          </div>
+          <div class="showcase-tile" data-jump-category="Gents Wallets &amp; Belts">
+            <div class="showcase-icon">💼</div>
+            <div>
+              <strong>Wallets &amp; Belts</strong>
+              <span>Classic Gents Collection</span>
+            </div>
+          </div>
+          <div class="showcase-tile" data-jump-category="Artificial Jewellery">
+            <div class="showcase-icon">💎</div>
+            <div>
+              <strong>Artificial Jewellery</strong>
+              <span>Festive &amp; Daily Wear</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-contact-card">
+          <div>
+            <small>Direct Store Phone &amp; WhatsApp</small>
+            <strong>+91 7982239378</strong>
+          </div>
+          <a href="https://wa.me/917982239378" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+            Chat Now →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Our Store Catalog</h2>
+          <p>Select a category or add products to your cart to send your order directly on WhatsApp.</p>
+        </div>
+        <div id="resultCount" style="font-weight: 700; color: var(--ink-muted); font-size: 0.9rem;"></div>
+      </div>
+
+      <div class="category-pills" id="categoryPills" role="tablist" aria-label="Product categories"></div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Why Winwon Section -->
+  <section class="section trust-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Why Shop at Winwon Accessories Store?</h2>
+          <p>Quality products, honest prices, and instant personal support on call &amp; WhatsApp.</p>
+        </div>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-icon">✅</div>
+          <h3>Quality Checked Stock</h3>
+          <p>Every speaker, earphone, data cable, and smart gadget is tested before dispatch for reliable performance.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">💰</div>
+          <h3>Retail &amp; Bulk Rates</h3>
+          <p>Best pocket-friendly prices for single pieces as well as shopkeepers and bulk gift orders.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">💬</div>
+          <h3>Easy WhatsApp Ordering</h3>
+          <p>No complicated checkout — add items to cart and confirm your order directly with us on +91 7982239378.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">🎁</div>
+          <h3>Tech + Fashion Under One Roof</h3>
+          <p>From 3D magnifiers and solar lamps to gents belts, wallets, and artificial jewellery — everything in one place.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wholesale & Custom Inquiry Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="inquiry-box">
+        <div class="inquiry-info">
+          <h2>Need Bulk Prices or Looking for More Items?</h2>
+          <p>
+            Looking for mobile covers, tempered glass, ring lights, chargers, power banks, or bulk gift combos? Send us your requirement directly on WhatsApp or call us anytime!
+          </p>
+          <div class="contact-pill-list">
+            <a href="tel:+917982239378" class="contact-pill">📞 Call: +91 7982239378</a>
+            <a href="https://wa.me/917982239378" target="_blank" rel="noopener" class="contact-pill">💬 WhatsApp: +91 7982239378</a>
+          </div>
+        </div>
+
+        <form class="inquiry-form" id="inquiryForm">
+          <h3 style="font-size: 1.15rem; font-weight: 800;">Quick Store Inquiry</h3>
+          <div class="form-group">
+            <label for="inqName">Your Name</label>
+            <input type="text" id="inqName" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="inqCategory">Product Category</label>
+            <select id="inqCategory">
+              <option value="Mobile Accessories &amp; Cables">Mobile Accessories &amp; Cables</option>
+              <option value="Bluetooth Speaker &amp; Earphones">Bluetooth Speaker &amp; Earphones</option>
+              <option value="Smart Gadgets &amp; Solar Lamp">Smart Gadgets &amp; Solar Lamp</option>
+              <option value="3D Mobile Magnifier &amp; Stands">3D Mobile Magnifier &amp; Stands</option>
+              <option value="Gents Wallets &amp; Belts">Gents Wallets &amp; Belts</option>
+              <option value="Artificial Jewellery">Artificial Jewellery</option>
+              <option value="Bulk / Wholesale Order">Bulk / Wholesale Order (Etc.)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="inqMessage">Requirement / Item Details</label>
+            <textarea id="inqMessage" rows="3" placeholder="Tell us what item or quantity you need..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-whatsapp" style="width: 100%; padding: 12px;">
+            💬 Send Inquiry on WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>Winwon Accessories Store</strong>
+          <p style="font-size: 0.9rem; max-width: 340px;">
+            Your one-stop destination for Mobile Accessories, Bluetooth Speakers, Earphones, Data Cables, Smart Gadgets, Solar Lamps, Mobile Stands, 3D Magnifiers, Gents Wallets &amp; Belts, and Artificial Jewellery.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Top Categories</h4>
+          <ul>
+            <li><a href="#catalog" data-footer-cat="Audio &amp; Speakers">Bluetooth Speakers &amp; Earphones</a></li>
+            <li><a href="#catalog" data-footer-cat="Cables &amp; Stands">Data Cables &amp; Mobile Stands</a></li>
+            <li><a href="#catalog" data-footer-cat="Smart Gadgets &amp; Solar">Smart Gadgets &amp; Solar Lamps</a></li>
+            <li><a href="#catalog" data-footer-cat="3D Magnifier">3D Mobile Magnifier</a></li>
+            <li><a href="#catalog" data-footer-cat="Gents Wallets &amp; Belts">Gents Wallets &amp; Belts</a></li>
+            <li><a href="#catalog" data-footer-cat="Artificial Jewellery">Artificial Jewellery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Store</h4>
+          <ul>
+            <li><a href="tel:+917982239378">📞 Phone: +91 7982239378</a></li>
+            <li><a href="https://wa.me/917982239378" target="_blank" rel="noopener">💬 WhatsApp: +91 7982239378</a></li>
+            <li>🕒 Mon – Sun: 10:00 AM – 9:00 PM</li>
+            <li>📦 Retail &amp; Wholesale Inquiries Welcome</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow"></span> Winwon Accessories Store. All rights reserved.</span>
+        <span>Phone &amp; WhatsApp: +91 7982239378</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3 style="font-weight: 800;">🛒 Your Cart</h3>
+      <button class="icon-close" id="closeCartBtn" type="button" aria-label="Close Cart">✕</button>
+    </div>
+
+    <div class="drawer-body" id="cartItems"></div>
+
+    <div class="drawer-footer">
+      <div class="cart-total-row">
+        <span>Total Estimate</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <div class="form-group">
+        <input type="text" id="custName" placeholder="Your Name (optional)" />
+      </div>
+      <div class="form-group">
+        <input type="text" id="custAddress" placeholder="Delivery City / Address (optional)" />
+      </div>
+      <button class="btn btn-whatsapp" id="checkoutWhatsappBtn" type="button" style="width: 100%; padding: 13px;">
+        💬 Order Cart on WhatsApp
+      </button>
+      <button class="btn btn-outline btn-sm" id="clearCartBtn" type="button">Clear Cart</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Product Modal -->
+  <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="drawer-header">
+      <span id="modalCategory" style="font-size: 0.82rem; font-weight: 700; color: var(--accent-hover);"></span>
+      <button class="icon-close" id="closeModalBtn" type="button" aria-label="Close product preview">✕</button>
+    </div>
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+
+  <!-- Floating Buttons -->
+  <div class="floating-actions">
+    <a
+      href="https://wa.me/917982239378?text=Hello%20Winwon%20Accessories%20Store!%20I%20have%20a%20question."
+      target="_blank"
+      rel="noopener"
+      class="float-btn float-wa"
+      aria-label="WhatsApp Winwon Accessories Store"
+    >
+      💬 <span>WhatsApp 7982239378</span>
+    </a>
+    <a href="tel:+917982239378" class="float-btn float-call" aria-label="Call Winwon Accessories Store">
+      📞 <span>Call Now</span>
+    </a>
+  </div>
+
+  <div class="toast" id="toast">Added to cart</div>
+
+  <script src="img1.js"></script>
+  <script src="img2.js"></script>
+  <script src="img3.js"></script>
+  <script src="img4.js"></script>
+  <script src="img5.js"></script>
+  <script src="img6.js"></script>
+  <script src="app.js"></script>
+</body>
+  </html>
